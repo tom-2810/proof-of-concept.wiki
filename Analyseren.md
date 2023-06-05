@@ -17,7 +17,7 @@ Directe communicatie met de opdrachtgever verloopt via een Teams groepschat.
 * Zijn er toegankelijkheidseisen? **Nee**
 * Wat zijn uw contactgegevens? **Teams groepschat**
 * Wat is de doelgroep? **Reizigers op Schiphol die vertrek en aankomst tijden willen inzien van een vlucht**
-* Wat is de opdracht? **Maak een kaart waar aankomst en vertrek tijden op te zoeken zijn. Laat je leiden door de uitstraling van https://www.schiphol.nl/nl/**
+* Wat is de opdracht? **Maak een kaart waar aankomst en vertrek tijden op te vinden zijn. Laat je leiden door de uitstraling van https://www.schiphol.nl/nl/**
 
 
 # Opdracht
