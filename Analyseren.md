@@ -6,14 +6,76 @@ https://www.schiphol.nl/nl/
 
 ## Contactgegevens
 
+Contactpersoon: Ischa Gast
+
+Directe communicatie met de opdrachtgever verloopt via een Teams groepschat.
+
 # Briefing vragen
 
-* Zijn er toegankelijkheidseisen?
-* Wat zijn uw contactgegevens?
-* Wat is de doelgroep?
-* Wat is de opdracht?
+* Zijn er toegankelijkheidseisen? **Nee**
+* Wat zijn uw contactgegevens? **Teams groepschat**
+* Wat is de doelgroep? **Reizigers op Schiphol die vertrek en aankomst tijden willen inzien van een vlucht**
+* Wat is de opdracht? **Maak een kaart waar aankomst en vertrek tijden op te zoeken zijn. Laat je leiden door de uitstraling van https://www.schiphol.nl/nl/**
 
 
 # Opdracht
 
-Maak een dashboard met vluchten van en naar Schiphol.
+Maak een dashboard, in de vorm van een kaart, met vluchten van en naar Schiphol.
+
+# Debriefing
+
+```
+Debriefing Schiphol
+
+Contactgegevens:
+Schiphol airport
+1118 AX Schiphol
+Amsterdam
+
+Contactpersoon: Ischa Gast
+Datum aanvraag: 05/06/2023
+Datum oplevering: 22/06/2023
+
+Projectleden:
+1. Tolga
+2. Joëlle Verspeek
+3. Tom Poortman
+
+Achtergrondinformatie:
+Schiphol is een belangrijke luchthaven van Nederland in de buurt van Amsterdam. Het is een internationale
+luchthaven met duizenden dagelijkse vluchten die vertrekken en aankomen.Tot slot is Schiphol een knooppunt
+voor zowel passagiers- vrachtvervoer en speelt een belangrijke rol in het internationale luchtverkeer.
+Opdracht omschrijving:
+Front-end applicatie te ontwikkelen waarbij de vertrekkende of aankomende vluchten van Schiphol op een kaart
+worden weergegeven. Het doel van deze opdracht is om jullie vaardigheden op het gebied van front-end
+ontwikkeling te versterken en ervaring op te doen met het werken met externe API's.
+
+Aanleiding:
+In sprint 12: Proof of concept hebben wij de opdracht gekregen een data driven online concept te ontwerpen. Op
+05/06/2023 zijn wij onderverdeeld onder verschillende opdrachtgevers. Het is aan de projectleden alles toe te
+passen wat zij in het schooljaar hebben geleerd.
+
+Doelgroep:
+- Mensen die gebruik maken van vluchten in/uitgaan van Schiphol Airport
+- Kennis/vrienden/familie die up to date willen blijven waar hun relatie zich bevindt in zijn/haar reis
+
+Doelstellingen:
+Reizigers kunnen door middel van een kaart vluchten inzien die van en naar Schiphol gaan. Dit maakt de data
+visueel, waardoor de eindgebruiker makkelijker vluchten en bijbehorende data kan zoeken/vinden. Dit in
+combinatie met hun huidige API.
+
+Planning:
+De oplevering van het project is 22/06/2023. Als er nog behoefte is aan een tussentijdse meeting, zal dit via
+teams door gecommuniceerd worden.
+
+Eisen:
+Probeer zoveel mogelijk de huidige huisstijl te behouden van Schiphol. Hiervoor hebben we een repository gekregen
+waar veel uit te halen valt: https://github.com/IschaGast/Sprint12-POC-Schiphol
+
+Randvoorwaarden:
+- Er wordt geen content geleverd.
+- Applicatie wordt gemaakt met Node, Express, EJS, HTML, CSS en JS.
+- Er zijn geen teamleden om aan te stellen, opdracht wordt individueel gemaakt.
+Relatie met andere projecten:
+Losstaand project heeft geen verband met de officiële Schiphol website.
+```
