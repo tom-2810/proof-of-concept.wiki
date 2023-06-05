@@ -1,5 +1,7 @@
 # Opdrachtgever
 
+![schiphol_logo](https://github.com/tom-2810/proof-of-concept/assets/112861614/375d0cef-b96c-48f5-8d73-f392ae194132)
+
 Mijn opdrachtgever voor de komende drie weken is Schiphol.
 
 https://www.schiphol.nl/nl/
