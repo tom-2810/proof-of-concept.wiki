@@ -6,6 +6,11 @@ https://www.schiphol.nl/nl/
 
 ## Contactgegevens
 
+# Briefing vragen
+
+Zijn er toegankelijkheidseisen?
+Wat zijn uw contactgegevens?
+Wat 
 
 # Opdracht
 
