@@ -8,9 +8,11 @@ https://www.schiphol.nl/nl/
 
 # Briefing vragen
 
-Zijn er toegankelijkheidseisen?
-Wat zijn uw contactgegevens?
-Wat 
+* Zijn er toegankelijkheidseisen?
+* Wat zijn uw contactgegevens?
+* Wat is de doelgroep?
+* Wat is de opdracht?
+
 
 # Opdracht
 
