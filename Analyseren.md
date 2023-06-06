@@ -93,3 +93,21 @@ Losstaand project heeft geen verband met de officiële Schiphol website.
 * _**Aparte pagina's**_ voor vlucht _**cards**_ en _**kaart**_.
 * Knop om te _**switchen tussen**_ vlucht _**cards overzicht**_ en live _**kaart**_.
 * _**Filter**_ en _**sorteer**_ systeem.
+
+## Inspiratie
+
+In de [README van de opdrachtgever](https://github.com/tom-2810/Sprint12-POC-Schiphol#techniek) staan wat bronnen ter inspiratie.
+
+### Flightradar24
+
+[Flightradar24](https://www.flightradar24.com/) is de bekendste vluchten tracker. Hiermee zie je op een kaart alle toestellen die op dat moment vliegen, vertrekken of landen. Je kan onder meer filteren op Airport, zoals AMS (Amsterdam Schiphol Airport).
+
+![image](https://github.com/tom-2810/proof-of-concept/assets/112861614/b33ae41f-7e66-4346-9845-743aabfe2a0b)
+
+![image](https://github.com/tom-2810/proof-of-concept/assets/112861614/19435902-1f8e-44ff-b199-72aae96c4f43)
+
+### Omgevingsinfoschiphol
+
+Met [Omgevingsinfoschiphol](https://omgevingsinfoschiphol.nl/) kan je ook kiezen voor Google Maps (Sateliet).
+
+![image](https://github.com/tom-2810/proof-of-concept/assets/112861614/3bcfe45e-dfe5-4b64-aa74-7ca7464372ef)
