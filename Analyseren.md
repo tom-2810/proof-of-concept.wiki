@@ -111,3 +111,6 @@ In de [README van de opdrachtgever](https://github.com/tom-2810/Sprint12-POC-Sch
 Met [Omgevingsinfoschiphol](https://omgevingsinfoschiphol.nl/) kan je ook kiezen voor Google Maps (Sateliet).
 
 ![image](https://github.com/tom-2810/proof-of-concept/assets/112861614/3bcfe45e-dfe5-4b64-aa74-7ca7464372ef)
+
+## Morphological Chart
+
