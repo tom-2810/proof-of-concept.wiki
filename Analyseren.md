@@ -81,3 +81,15 @@ Randvoorwaarden:
 Relatie met andere projecten:
 Losstaand project heeft geen verband met de officiële Schiphol website.
 ```
+
+# Ideeëngeneratie
+
+## Brainstorm
+
+* _**Google kaart**_ met _**pin's**_.
+* _**Live wereldbol**_ waarop ingezoomd kan worden.
+* _**Neppe (3D) wereld bol**_ als welkom scherm. Gaat snel draaien met laden, vergroot, wolken vliegen langs en kaart word getoond.
+* Vertrek en aankomst _**cards van vluchten**_.
+* _**Aparte pagina's**_ voor vlucht _**cards**_ en _**kaart**_.
+* Knop om te _**switchen tussen**_ vlucht _**cards overzicht**_ en live _**kaart**_.
+* _**Filter**_ en _**sorteer**_ systeem.
