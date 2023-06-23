@@ -17,4 +17,7 @@ Helaas had de Schiphol Flight API geen gegevens over de vliegvelden, waardoor ik
 Om de lat en lon waarden van een Airport client-side op de map te kunnen plaatsen heb ik deze vanuit de server-side meegegeven.
 Van het server-side JS bestand geef ik deze gegevens door aan het server-side ejs bestand. Vervolgens kan de client uit het html bestand de gegevens halen en deze verwerken op de kaart via map.js.
 
-Responsive dashboard
+# Responsive dashboard
+
+Ik heb de website mobile first ontwikkeld. Hiervoor heb ik gekozen om de lijst vanuit links te voorschijn te laten komen, door middel van een switch. Zodra het scherm het mobile formaat overschrijd, verdwijnt deze switch en word de lijst naast de kaart geplaatst.
+
