@@ -8,4 +8,4 @@ Later kreeg ik een `service unavailable` melding, nadat ik een fetch had gepushe
 
 # Port fallback
 
-Om de hosting niet verplicht te stellen aan mijn localhost port geef ik een optie mee. `const port = process.env.PORT || 8000`, als er dus geen port nummer word aangegeven, valt het terug op het door mij bepaalde port nummer `8000` in dit geval.
+Om de hosting niet verplicht te stellen aan mijn localhost port geef ik een optie mee. `const port = process.env.PORT || 8000`, als er dus geen port nummer word aangegeven, valt het terug op het door mij bepaalde port nummer, `8000` in dit geval.
