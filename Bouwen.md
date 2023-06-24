@@ -13,7 +13,7 @@ Om een kaart mogelijk te maken heb ik meerdere opties bekeken. Mapbox leek mij e
 
 # IATA JSON
 
-Helaas had de Schiphol Flight API geen gegevens over de vliegvelden, waardoor ik deze niet kon plaatsen op de map met lat en lon. Ik heb internet afgespurt naar een IATA bestand, waarin Airport afkorting, lat en lon waarden stond. Uiteindelijk had ik een `.csv` bestandje gevonden. Hier had ik nog niet eerder mee gewerkt en heb deze omgezet naar een JSON formaat.
+Helaas had de Schiphol Flight API geen gegevens over de vliegvelden, waardoor ik deze niet kon plaatsen op de map met lat en lon. Ik heb internet afgespurt naar een IATA bestand, waarin Airport afkorting, lat en lon waarden stond. Uiteindelijk had ik een `.csv` bestandje gevonden. Hier had ik nog niet eerder mee gewerkt en heb deze omgezet naar een `json` formaat.
 
 # Server side JS -> Server side EJS -> Client side JS
 
