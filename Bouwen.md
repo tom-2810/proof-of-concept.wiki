@@ -61,3 +61,15 @@ https://github.com/tom-2810/proof-of-concept/blob/7c529a50b1bf9dbcfca7578d5ae66d
 
 Ik heb de website mobile first ontwikkeld. Hiervoor heb ik gekozen om de lijst vanuit links te voorschijn te laten komen, door middel van een switch. Zodra het scherm het mobile formaat overschrijd, verdwijnt deze switch en word de lijst naast de kaart geplaatst.
 
+```css
+@media only screen and (min-width: 880px) {
+    .dashboard {
+        display: grid;
+        grid-template-columns: 1fr 1.9fr;
+        width: 100%;
+    }
+
+    #list-map-switch {
+        display: none;
+    }
+```
