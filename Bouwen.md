@@ -3,6 +3,10 @@
 De opdrachtgever heeft mij verwezen naar hun Schiphol Flight API. https://www.schiphol.nl/en/developer-center/page/our-flight-api-explored/ .
 Ik heb tijdens het analyseren alvast een blik geworpen op wat deze API bevat, maar was vrij snel begonnen met bouwen.
 Om live data mogelijk te maken dacht ik Node en Socket.io nodig te hebben. Hiervoor ben ik even teruggegaan naar [my-first-chatroom](https://github.com/tom-2810/my-first-chatroom).
+Samen met Socket.io stuur ik iedere 10 seconden vanuit de server (vernieuwde) data naar alle clients.
+```js
+setInterval(getFlights, 10000)
+```
 
 ![image](https://github.com/tom-2810/proof-of-concept/assets/112861614/4690e9b3-41d4-498d-8883-c5dc8b5a3336)
 
