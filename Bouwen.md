@@ -55,6 +55,7 @@ let arrivalAirport = ''
 const departureAirportCoordinates = [departureAirport.latitude, departureAirport.longitude]
 const arrivalAirportCoordinates = [arrivalAirport.latitude, arrivalAirport.longitude]
 ```
+https://github.com/tom-2810/proof-of-concept/blob/7c529a50b1bf9dbcfca7578d5ae66d4fafbc3cdf/public/scripts/map.js#L16-L17
 
 # Responsive dashboard
 
